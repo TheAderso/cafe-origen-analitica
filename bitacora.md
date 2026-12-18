@@ -31,3 +31,18 @@ Cada elemento del arreglo `ventas` representa un registro de una venta y tiene s
 - La muestra incluye **8 códigos de cliente únicos**, aunque solo 7 tienen alguna compra con cantidad positiva.
 
 **Criterio general:** la fuente de datos se mantiene intacta. Las reglas de limpieza se aplicarán al elaborar los reportes, sin sobrescribir los datos originales.
+
+## Verificación en v0.1
+
+| Caso probado | Resultado esperado y observado |
+|---|---|
+| Muestra completa | 12 filas, 11 ventas efectivas, 21 unidades, $985.000 COP. |
+| Medellín / medellín | Un solo grupo: 4 ventas, 7 unidades, $356.000. |
+| Cantidad cero (id 8) | No cambia los ingresos, unidades, ranking ni ticket promedio. C06 cuenta entre los 8 clientes distintos, no entre los 7 compradores. |
+| Clientes repetidos | Se cuentan una sola vez para el indicador de clientes únicos. |
+| Productos repetidos | Origen Huila lidera el ranking con 7 unidades. |
+| Arreglo vacío | 0 ingresos, unidades, ventas y ticket; ranking y ciudades vacíos, mayor/menor venta sin resultado. |
+| Empate de unidades entre productos | Se desempata por nombre en orden ascendente para un reporte determinista. |
+| Cantidad negativa, decimal, precio negativo o campos esenciales vacíos | Se rechaza el reporte con TypeError; no se corrige ni elimina la fuente silenciosamente. |
+
+El ticket promedio se calcula por **registro de venta efectiva**, no por cliente ni por día. Una venta de cantidad positiva y precio cero es válida. La mayor y menor venta se calculan por importe (cantidad × precio), conservando la primera en caso de empate. En el ranking no aparecen productos con ventas exclusivamente de cantidad cero. Los nombres de productos y los códigos de clientes se agrupan por coincidencia exacta; solo se normaliza la ciudad. Se asume que cada fila válida representa una transacción independiente.

@@ -1,0 +1,17 @@
+{
+  "name": "cafe-origen-analitica",
+  "version": "1.0.0",
+  "description": "Analítica Café Origen - Algoritmia 2, Semana 1",
+  "private": true,
+  "scripts": {
+    "explorar": "node src/explorar.js",
+    "v01": "node src/analitica.js",
+    "v02": "node src/medir.js",
+    "start": "node src/optimizada.js",
+    "comparar": "node src/comparar.js",
+    "test": "node --test pruebas/analitica.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
