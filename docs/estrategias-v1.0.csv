@@ -1,0 +1,26 @@
+algoritmo,n,operacionesBruto,operacionesOptimizado,reduccionPct,msBruto,msOptimizado
+clientes recurrentes,50,1085,96,91.15,0.0168,0.0178
+frecuencia de productos,50,1085,96,91.15,0.0085,0.0073
+combos por complemento,50,1225,100,91.84,0.0053,0.0041
+mejor racha,50,560,84,85,0.0028,0.0037
+presupuesto exacto,50,1275,100,92.16,0.0068,0.0045
+clientes recurrentes,100,4286,192,95.52,0.0209,0.0085
+frecuencia de productos,100,4286,192,95.52,0.0222,0.0147
+combos por complemento,100,4950,200,95.96,0.01,0.0073
+mejor racha,100,2244,167,92.56,0.0054,0.001
+presupuesto exacto,100,5050,200,96.04,0.0105,0.0011
+clientes recurrentes,250,26356,479,98.18,0.1048,0.0473
+frecuencia de productos,250,26356,479,98.18,0.0997,0.0221
+combos por complemento,250,31125,500,98.39,0.0636,0.0043
+mejor racha,250,13944,417,97.01,0.0277,0.0035
+presupuesto exacto,250,31375,500,98.41,0.1099,0.002
+clientes recurrentes,500,105153,958,99.09,0.5035,0.0539
+frecuencia de productos,500,105153,958,99.09,0.6791,0.0492
+combos por complemento,500,124750,1000,99.2,0.2348,0.0088
+mejor racha,500,55610,834,98.5,0.1076,0.0013
+presupuesto exacto,500,125250,1000,99.2,0.2435,0.0021
+clientes recurrentes,1000,420986,1917,99.54,1.9297,0.0984
+frecuencia de productos,1000,420986,1917,99.54,2.0791,0.0978
+combos por complemento,1000,499500,2000,99.6,1.1595,0.0174
+mejor racha,1000,222444,1667,99.25,0.4484,0.0025
+presupuesto exacto,1000,500500,2000,99.6,1.0695,0.0042

@@ -58,3 +58,6 @@ Para claves fijas, aumentar de 120 a 1.200 filas multiplica aproximadamente por 
 Para claves variables, duplicar de 500 a 1.000 filas eleva las operaciones de 544.862 a 2.182.444, aproximadamente cuatro veces. El recorrido compara cada nueva clave contra las anteriores: 0 + 1 + 2 + … + (k − 1) = k(k − 1)/2. El ordenamiento por selección también efectúa p(p − 1)/2 comparaciones.
 
 **Conclusión:** el principal cuello de botella no es un solo ciclo de ventas, sino las búsquedas dentro de los arreglos y el ordenamiento cuadrático. En el Día 3 conviene usar Set/Map y un algoritmo de ordenamiento más eficiente, verificando que el reporte final permanezca equivalente.
+
+
+**MiniReto 3: cadenas de métodos.** Para el contraste filter/map/reduce frente a un ciclo, consulta [mini retos](miniretos.md) y [cadenas-metodos-v0.2.csv](cadenas-metodos-v0.2.csv).

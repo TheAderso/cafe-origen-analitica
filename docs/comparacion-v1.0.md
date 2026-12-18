@@ -60,3 +60,6 @@ npm test
 ## Conclusión
 
 Usar estructuras que permiten agrupar por clave y reducir las pasadas sobre los datos mejora la escalabilidad sin cambiar los resultados ni modificar la muestra. Elegir un algoritmo de ordenamiento con mejor complejidad reduce el costo cuando también crece la cantidad de productos distintos.
+
+
+**Estrategias adicionales del Día 3.** Las comparaciones de clientes recurrentes, frecuencias, complementos, dos punteros y ventana deslizante se documentan en [MiniRetos](miniretos.md) y [estrategias-v1.0.csv](estrategias-v1.0.csv).
