@@ -46,3 +46,19 @@ Cada elemento del arreglo `ventas` representa un registro de una venta y tiene s
 | Cantidad negativa, decimal, precio negativo o campos esenciales vacíos | Se rechaza el reporte con TypeError; no se corrige ni elimina la fuente silenciosamente. |
 
 El ticket promedio se calcula por **registro de venta efectiva**, no por cliente ni por día. Una venta de cantidad positiva y precio cero es válida. La mayor y menor venta se calculan por importe (cantidad × precio), conservando la primera en caso de empate. En el ranking no aparecen productos con ventas exclusivamente de cantidad cero. Los nombres de productos y los códigos de clientes se agrupan por coincidencia exacta; solo se normaliza la ciudad. Se asume que cada fila válida representa una transacción independiente.
+
+
+## Casos borde de los MiniRetos adicionales
+
+| Caso | Decisión |
+|---|---|
+| Arreglos paralelos vacíos | Devuelven grupos vacíos; el total permanece en cero. |
+| Cliente repetido con una fila de cantidad cero | Solo son recurrentes si existen al menos dos compras efectivas. |
+| Precios iguales en combos | Se cuentan pares de posiciones distintas; no se reutiliza la misma posición. |
+| Combo sin solución o un solo artículo | Conteo 0; la búsqueda devuelve null. |
+| Racha con k superior a la longitud | Devuelve null; k no positivo o no entero se rechaza. |
+| Empate entre rachas | Se conserva la primera ventana. |
+| Presupuesto exacto con ceros o sin solución | Segmento no vacío de menor inicio y fin; null si no existe. |
+| Importes negativos o no enteros en técnicas de ventana | Se rechazan para conservar las precondiciones de los algoritmos. |
+
+Consulta las trazas, precondiciones y comparación en [docs/miniretos.md](docs/miniretos.md).

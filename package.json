@@ -9,7 +9,11 @@
     "v02": "node src/medir.js",
     "start": "node src/optimizada.js",
     "comparar": "node src/comparar.js",
-    "test": "node --test pruebas/analitica.test.js"
+    "test": "node --test",
+    "miniretos:dia1": "node src/miniretos-dia1.js",
+    "miniretos:dia3": "node src/miniretos-dia3.js",
+    "miniretos:medir": "node src/medir-miniretos.js",
+    "lanzamiento": "node src/optimizada.js && node src/miniretos-dia3.js"
   },
   "engines": {
     "node": ">=18"

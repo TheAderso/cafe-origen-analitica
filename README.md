@@ -10,6 +10,19 @@ Proyecto de análisis de ventas de Café Origen que conserva la muestra original
 - [x] **Día 2 · v0.2:** [tabla de operaciones](docs/operaciones-v0.2.csv), [informe de rendimiento y Big O](docs/informe-v0.2.md) y [script de medición](src/medir.js).
 - [x] **Día 3 · v1.0:** [algoritmos optimizados](src/optimizada.js), [comparación antes/después](docs/comparacion-v1.0.md), [tabla comparativa](docs/comparacion-v1.0.csv) y [pruebas automatizadas](pruebas/analitica.test.js).
 
+## Los 12 MiniRetos
+
+La [guía de MiniRetos](docs/miniretos.md) documenta cada reto, la traza del Día 1, el análisis de cadenas de métodos del Día 2 y las técnicas de entrevista del Día 3.
+
+| Día | MiniRetos complementarios | Ejecutar |
+|---|---|---|
+| 1 | Recorridos, filtros, acumulaciones, arreglos paralelos y agrupaciones con métodos | `npm run miniretos:dia1` |
+| 2 | Cadenas filter/map/reduce, medición temporal y espacial | `npm run miniretos:medir` |
+| 3 | Clientes recurrentes, Map/Set, frecuencias, complementos, dos punteros y ventana deslizante | `npm run miniretos:dia3` |
+| 3 | Lanzamiento completo: reporte optimizado y técnicas adicionales | `npm run lanzamiento` |
+
+Tablas adicionales: [cadenas de métodos v0.2](docs/cadenas-metodos-v0.2.csv) y [estrategias v1.0](docs/estrategias-v1.0.csv).
+
 ## Cómo ejecutar
 
 Requiere Node.js 18 o superior. No utiliza paquetes externos ni requiere `npm install`.
@@ -58,19 +71,30 @@ cafe-origen-analitica/
 │   ├── analitica.js      # Día 1: v0.1
 │   ├── medir.js          # Día 2: v0.2
 │   ├── optimizada.js     # Día 3: v1.0
-│   └── comparar.js       # Validación y rendimiento comparativo
+│   ├── comparar.js       # Validación y rendimiento comparativo
+│   ├── miniretos-dia1.js # Arreglos paralelos, métodos y trazas
+│   ├── miniretos-dia3.js # Marcas, conteo, complementos y ventanas
+│   └── medir-miniretos.js # Comparación de técnicas
 ├── docs/
 │   ├── informe-v0.2.md
 │   ├── operaciones-v0.2.csv
 │   ├── comparacion-v1.0.md
-│   └── comparacion-v1.0.csv
+│   ├── comparacion-v1.0.csv
+│   ├── miniretos.md       # Desarrollo de los 12 retos
+│   ├── cadenas-metodos-v0.2.csv
+│   └── estrategias-v1.0.csv
 ├── pruebas/
-│   └── analitica.test.js
+│   ├── analitica.test.js
+│   └── miniretos.test.js
 ├── bitacora.md
 ├── package.json
 ├── .gitignore
 └── README.md
 ```
+
+## Pruebas
+
+`npm test` ejecuta 18 pruebas automatizadas de los informes y los MiniRetos, verificando resultados, equivalencia de algoritmos, entradas vacías, ceros, repetidos y empates.
 
 ## Resumen de rendimiento
 
